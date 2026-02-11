@@ -1,0 +1,15 @@
+streamlit
+google-generativeai
+langchain
+langchain-community
+chromadb
+sentence-transformers
+pypdf
+python-docx
+beautifulsoup4
+requests
+pillow
+pytesseract
+openai-whisper
+moviepy
+python-dotenv
